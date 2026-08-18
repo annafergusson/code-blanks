@@ -4,7 +4,7 @@
 
 > Note: The architecture of this Quarto extension was influenced by the [Flouish Quarto extension](https://github.com/kbodwin/flourish) developed by Kelly Bodwin and Visruth Kandali.
 
-![](code-blanks.svg)
+![](code-blanks.png)
 
 **Why code blanks?**
 
