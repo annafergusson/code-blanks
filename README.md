@@ -16,6 +16,8 @@ The "code blanks" approach is being investigated through several research projec
 
 [Slides from SDSS2025 talk *Learning through tinkering: Designing interactive worked examples for introductory-level data science students*](https://github.com/annafergusson/sdss2026/blob/main/README.md)
 
+An archived version of the `code-blanks` software is available through the University of Auckland Figshare repository: https://doi.org/10.17608/k6.auckland.33869056
+
 ## Features
 
 * Editable code blanks inside R examples
