@@ -14,7 +14,7 @@
 
 The "code blanks" approach is being investigated through several research projects led by Dr Anna Fergusson (University of Auckland).
 
-[Paper published in Journal of Data science,_ Designing Interactive Coding Tasks to Support the Integration of Statistical and Computational Thinking: Code Blanks in Introductory Data Science_](https://jds-online.org/journal/JDS/article/1517/info)
+[Paper published in Journal of Data science,__Designing Interactive Coding Tasks to Support the Integration of Statistical and Computational Thinking: Code Blanks in Introductory Data Science_](https://jds-online.org/journal/JDS/article/1517/info)
 
 [Five minute YouTube video about code blanks from eCOTS 2026, _Learning through tinkering: A scaffolded approach to introducing data science programming_](https://www.youtube.com/watch?v=8qIEG27cooc)
 
