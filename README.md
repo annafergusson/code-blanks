@@ -14,7 +14,11 @@
 
 The "code blanks" approach is being investigated through several research projects led by Dr Anna Fergusson (University of Auckland).
 
-[Slides from SDSS2025 talk *Learning through tinkering: Designing interactive worked examples for introductory-level data science students*](https://github.com/annafergusson/sdss2026/blob/main/README.md)
+[Paper published in Journal of Data science,_Designing Interactive Coding Tasks to Support the Integration of Statistical and Computational Thinking: Code Blanks in Introductory Data Science_](https://jds-online.org/journal/JDS/article/1517/info)
+
+[Five minute YouTube video about code blanks from eCOTS 2026, _Learning through tinkering: A scaffolded approach to introducing data science programming_](https://www.youtube.com/watch?v=8qIEG27cooc)
+
+[Slides from SDSS2026 talk *Learning through tinkering: Designing interactive worked examples for introductory-level data science students*](https://github.com/annafergusson/sdss2026/blob/main/README.md)
 
 An archived version of the `code-blanks` software is available through the University of Auckland Figshare repository: https://doi.org/10.17608/k6.auckland.33869056
 
